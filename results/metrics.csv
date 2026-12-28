@@ -1,0 +1,6 @@
+Model,Accuracy,Precision,Recall,Macro F1,Time per photo (ms),Size (MB)
+ResNet18 fine-tuned,0.984,0.989,0.983,0.986,2.26,42.65
+EfficientNet-B0 (frozen),0.916,0.921,0.914,0.914,8.12,15.33
+ResNet18 (frozen),0.867,0.898,0.864,0.867,2.96,42.65
+MobileNetV3 (frozen),0.843,0.898,0.839,0.853,5.46,5.83
+Custom CNN,0.434,0.318,0.410,0.309,0.75,0.36

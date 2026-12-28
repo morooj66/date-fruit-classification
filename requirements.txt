@@ -1,0 +1,16 @@
+# Google Colab already includes most of these; the notebook installs onnx/onnxruntime itself.
+# Install this file only for running on your own computer.
+torch
+torchvision
+numpy
+pandas
+matplotlib
+seaborn
+pillow
+tqdm
+ipython
+scikit-learn
+kagglehub
+onnx
+onnxruntime
+opencv-python
