@@ -4,7 +4,7 @@ Classifying 9 Saudi date varieties from a photo, using a custom CNN and transfer
 
 ## 1. Project Overview
 
-**Developer:** Morooj Mohammed
+**Developer:** Morooj Alrajhi
 
 This is my final project for the **Computer Vision for Developers** course at **SDAIA Academy**. The notebook template (structure, explanations, helper functions and most of the code) is course material provided by the instructor. My work was completing the `TODO` tasks, running the experiments and documenting the results.
 
